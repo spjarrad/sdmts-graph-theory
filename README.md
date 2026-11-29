@@ -65,7 +65,7 @@ expansion to 0.10 miles.
 
 <!-- INSERT TARGETED CONNECTIVITY OPTIMIZATION MAP HERE -->
 
-![Targeted Connectivity Optimization](images/targeted_optimization.png)
+![Targeted Connectivity Optimization](Images/targeted_optimization.png)
 
 ### Network Connectivity
 
@@ -83,7 +83,7 @@ at larger radii tested through 0.50 miles.
 
 <!-- INSERT WALKING RADIUS VS SCC COVERAGE CHART HERE -->
 
-![Walking Radius vs. SCC Coverage](images/walking_radius_coverage.png)
+![Walking Radius vs. SCC Coverage](Images/walking_radius_coverage.png)
 
 ### Network Structure & Passenger Demand
 
@@ -102,7 +102,7 @@ of reported weekday boardings.
 These findings suggest that structural importance and passenger
 demand should be evaluated as complementary planning metrics.
 
-![Betweenness Centrality vs. Weekday Boardings](images/betweenness_boardings.png)
+![Betweenness Centrality vs. Weekday Boardings](Images/betweenness_boardings.png)
 
 ### Network Resilience
 
