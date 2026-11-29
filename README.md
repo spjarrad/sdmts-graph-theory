@@ -11,7 +11,7 @@ reporting period (September 1, 2024 - January 25, 2025), the transit
 network was modeled as a directed graph containing 4,283 vertices
 and 4,734 directed transit edges.
 
-![San Diego MTS Transit Network](images/baseline_network.png)
+![San Diego MTS Transit Network](Images/baseline_network.png)
 
 ## Research Objectives
 
