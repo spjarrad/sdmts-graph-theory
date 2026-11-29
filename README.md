@@ -213,22 +213,8 @@ Place the following source files in the `Data/2024/` directory:
 - `stops.txt`
 - `routes.txt`
 - `trips.txt`
-- `stop_times.txt`
+- `stop_times.zip`
 - `avg_daily_stop_ridership.csv`
-
-### Data Availability
-
-Due to GitHub file size limitations, `stop_times.txt` is not
-included in this repository.
-
-The original historical GTFS dataset can be obtained from
-[Mobility Database](https://mobilitydatabase.org/).
-
-Select the San Diego MTS historical feed corresponding to
-September 1, 2024 – January 25, 2025.
-
-Extract `stop_times.txt` into the `Data/2024/` directory
-before executing the notebook.
 
 Open [Analysis.ipynb](Analysis.ipynb) and execute all cells
 sequentially.
