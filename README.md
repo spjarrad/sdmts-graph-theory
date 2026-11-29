@@ -117,6 +117,29 @@ occur at College Av & SDSU Transit Center.
 This identifies a potential structural vulnerability that warrants
 further investigation into network redundancy.
 
+## Geospatial Analysis with QGIS
+
+The Python-based network analysis was extended into QGIS
+to examine the geographic context of the identified
+connectivity bottlenecks near UCSD.
+
+The GIS workflow included:
+
+- Integration of GTFS data and Python-generated analytical layers
+- Coordinate reprojection from EPSG:4326 to EPSG:32611
+- Spatial data storage using GeoPackage
+- Attribute queries and categorized symbology
+- Spatial buffer analysis at 0.05-mile and 0.10-mile radii
+- Projected distance calculations for candidate connections
+- Cartographic visualization using OpenStreetMap
+
+![QGIS Connectivity Analysis](Images/qgis_connectivity_map.png)
+
+The spatial analysis provides geographic context for the
+candidate connections without assuming pedestrian accessibility.
+
+[View the full-resolution map (PDF)](GIS/qgis_connectivity_map.pdf)
+
 ## Recommendations
 
 - Prioritize pedestrian accessibility and GTFS transfer representation
@@ -151,6 +174,9 @@ further investigation into network redundancy.
 - Scikit-learn
 - SciPy
 - Matplotlib
+- QGIS
+- GeoPackage
+- OpenStreetMap
 
 ## Data Sources
 
