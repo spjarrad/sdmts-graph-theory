@@ -133,7 +133,7 @@ The GIS workflow included:
 - Projected distance calculations for candidate connections
 - Cartographic visualization using OpenStreetMap
 
-![QGIS Connectivity Analysis](Images/qgis_connectivity_map.png)
+![QGIS Connectivity Analysis](GIS/qgis_connectivity_map.png)
 
 The spatial analysis provides geographic context for the
 candidate connections without assuming pedestrian accessibility.
