@@ -58,8 +58,8 @@ rather than verified walking routes or proposed infrastructure.
 ### Targeted Connectivity Optimization
 
 Two strategically selected bidirectional candidate walking connections
-near UCSD Central Campus Station and Gilman Drive achieved **100%
-modeled strong connectivity** from the 0.05-mile baseline, requiring
+near UCSD Central Campus Station and Gilman Drive achieved 100%
+modeled strong connectivity from the 0.05-mile baseline, requiring
 99.87% fewer additional candidate connections than uniform radius
 expansion to 0.10 miles.
 
